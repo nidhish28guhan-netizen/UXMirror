@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UXMirror — Free AI Design Intelligence, Entirely in Your Browser</title>
+<meta name="description" content="Upload a screenshot, paste HTML, or drop a ZIP. UXMirror scores design, accessibility, and code quality — no account, no server, nothing stored.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="dark">
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="#" class="brand" data-view="view-home"><span class="mark"></span>UXMirror</a>
+    <ul class="navlinks">
+      <li><a data-view="view-home">Home</a></li>
+      <li><a data-view="view-analyze">Analyze</a></li>
+      <li><a data-view="view-history">History</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn" id="theme-toggle" title="Toggle theme">◐</button>
+      <a class="nav-cta" data-view="view-analyze">Start free analysis →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================= HOME ============================= -->
+<div class="view active" id="view-home">
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <div>
+          <p class="eyebrow">Free · No account · Nothing stored on any server</p>
+          <h1>Your product,<br>held up to <em>a mirror</em> that scores what it sees.</h1>
+          <p class="sub">Drop in a screenshot, HTML/CSS/JS, or a ZIP of a frontend project. UXMirror detects what it's looking at and reflects back a scored report — real contrast checks, a real accessibility audit, real code analysis. Everything runs in this browser; nothing is ever uploaded anywhere.</p>
+          <div class="hero-ctas">
+            <a class="btn-primary" data-view="view-analyze">Start free analysis →</a>
+            <a class="btn-secondary" data-view="view-analyze" onclick="document.getElementById('ai-box-anchor').scrollIntoView()">Add AI-enhanced critique</a>
+          </div>
+        </div>
+        <p class="hero-meta">No manual setup.<br><strong>Detect → analyze → score</strong> — instantly, in your tab.</p>
+      </div>
+
+      <div class="privacy-banner">
+        <span class="pb-mark">PRIVACY</span>
+        <p>UXMirror has no login, no database, and no backend. Everything — file parsing, color extraction, the accessibility audit, scoring — runs as JavaScript on your device. If you opt into AI-enhanced critique, your own API key is stored only in this browser and used only to call Anthropic's API directly; UXMirror never sees it.</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="wrap">
+      <span><b>11</b> analysis domains</span>
+      <span><b>0</b> accounts required</span>
+      <span><b>0–10</b> transparent scoring, every category</span>
+      <span><b>100%</b> client-side — audit the source yourself</span>
+    </div>
+  </div>
+
+  <section class="block" id="product">
+    <div class="wrap">
+      <div class="block-head">
+        <p class="eyebrow">What it reads</p>
+        <h2>Feed it almost anything with a UI.</h2>
+        <p>A screenshot, pasted HTML, or a ZIP of source files — UXMirror identifies what's inside and runs the checks that apply.</p>
+      </div>
+      <div class="bento">
+        <div class="cell"><h3>Visual</h3><div class="formats">PNG · JPG · JPEG<br>WebP · SVG · GIF</div></div>
+        <div class="cell"><h3>Pasted / Live Markup</h3><div class="formats">Paste HTML source<br>(view-source works great)</div></div>
+        <div class="cell wide"><h3>Frontend Projects</h3><div class="formats">React · Next.js · Vue · Nuxt · Angular · Svelte · Astro · SolidJS · Qwik · Remix — detected from code signatures</div></div>
+        <div class="cell"><h3>Source Files</h3><div class="formats">HTML · CSS · SCSS · LESS<br>JS · TS · JSX · TSX</div></div>
+        <div class="cell wide"><h3>Styling Systems</h3><div class="formats">Tailwind · Bootstrap · Material · Chakra · Ant Design · Mantine · Radix · shadcn/ui · DaisyUI · Styled Components · Emotion</div></div>
+        <div class="cell"><h3>Graphics &amp; Motion</h3><div class="formats">Three.js · R3F · Babylon.js<br>PixiJS · GSAP · Framer Motion · Lottie</div></div>
+        <div class="cell"><h3>Project Archives</h3><div class="formats">ZIP (unpacked in-browser)</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="pipeline">
+    <div class="wrap">
+      <div class="block-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Five steps, no configuration, no round trip to a server.</h2>
+        <p>UXMirror decides how to analyze your upload the moment it arrives.</p>
+      </div>
+      <div class="pipeline-list">
+        <div class="pline"><span class="idx">01</span><div><h4>Detect</h4><p>Every file you add is read locally and fingerprinted for type — image, markup, stylesheet, script, or archive.</p></div></div>
+        <div class="pline"><span class="idx">02</span><div><h4>Identify</h4><p>Framework and styling-system signatures are matched against the code — React or plain HTML, Tailwind or hand-rolled CSS.</p></div></div>
+        <div class="pline"><span class="idx">03</span><div><h4>Analyze</h4><p>Real algorithms run: WCAG contrast math, an axe-core accessibility audit, CSS/typography parsing, static code checks.</p></div></div>
+        <div class="pline"><span class="idx">04</span><div><h4>Enrich (optional)</h4><p>If you provide your own API key, a qualitative AI critique is layered on top of the deterministic scores.</p></div></div>
+        <div class="pline"><span class="idx">05</span><div><h4>Report</h4><p>Findings compile into one scored report you can filter, export, or share — stored only on your device.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="domains">
+    <div class="wrap">
+      <div class="block-head">
+        <p class="eyebrow">What it scores</p>
+        <h2>Eleven domains. One honest number for each.</h2>
+        <p>Every category you'll see in a real report — strengths, weaknesses, and a 0–10 score computed from what you actually uploaded.</p>
+      </div>
+      <div class="bento">
+        <div class="cell"><h3>Visual Design</h3><div class="formats">from an uploaded image</div></div>
+        <div class="cell"><h3>Color Intelligence</h3><div class="formats">contrast + harmony, from pixels</div></div>
+        <div class="cell"><h3>Typography</h3><div class="formats">from CSS</div></div>
+        <div class="cell"><h3>Components</h3><div class="formats">from HTML structure</div></div>
+        <div class="cell"><h3>Borders &amp; Effects</h3><div class="formats">from CSS</div></div>
+        <div class="cell"><h3>Motion</h3><div class="formats">from CSS</div></div>
+        <div class="cell"><h3>Accessibility</h3><div class="formats">real axe-core audit</div></div>
+        <div class="cell"><h3>UX</h3><div class="formats">structural heuristics</div></div>
+        <div class="cell"><h3>Business</h3><div class="formats">copy + CTA detection</div></div>
+        <div class="cell"><h3>Marketing</h3><div class="formats">headline + social proof</div></div>
+        <div class="cell"><h3>Technical Quality</h3><div class="formats">static code checks</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="roadmap" style="border-bottom:none;">
+    <div class="wrap">
+      <div class="block-head">
+        <p class="eyebrow">Honest scope</p>
+        <h2>What this is, and isn't.</h2>
+        <p>UXMirror is deliberately backend-free so it can stay free and store nothing. That trade-off has real limits.</p>
+      </div>
+      <div class="roadmap-grid">
+        <div class="rtier soon">
+          <div class="rlabel">Fully working today</div>
+          <ul>
+            <li>Image, HTML, CSS, JS, ZIP analysis</li>
+            <li>Real WCAG contrast &amp; axe-core audit</li>
+            <li>PDF / Markdown / JSON / CSV export</li>
+            <li>Shareable read-only report links</li>
+            <li>Optional AI critique (bring your own key)</li>
+          </ul>
+        </div>
+        <div class="rtier design">
+          <div class="rlabel">Partial / workaround</div>
+          <ul>
+            <li>Live URLs — paste view-source HTML instead of a link (browsers block reading cross-origin pages directly)</li>
+            <li>History — kept in this browser's local storage only, not synced anywhere</li>
+          </ul>
+        </div>
+        <div class="rtier horizon">
+          <div class="rlabel">Would need a backend</div>
+          <ul>
+            <li>Accounts, teams, roles</li>
+            <li>Billing / subscriptions</li>
+            <li>GitHub / GitLab / Figma OAuth integrations</li>
+            <li>Live URL screenshotting</li>
+            <li>Admin dashboards &amp; analytics</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="padding:100px 0; text-align:center; border-bottom:1px solid var(--hairline);">
+    <div class="wrap">
+      <p class="eyebrow">Ready when you are</p>
+      <h2 style="font-family:var(--display); font-weight:600; font-size:clamp(28px,4vw,44px); letter-spacing:-.02em; margin:16px auto 30px; max-width:18ch;">Hold your product up to the mirror.</h2>
+      <div style="display:flex; justify-content:center; gap:14px; flex-wrap:wrap;">
+        <a class="btn-primary" data-view="view-analyze">Start free analysis →</a>
+        <a class="btn-secondary" data-view="view-history">View local history</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <a href="#" class="brand" data-view="view-home"><span class="mark"></span>UXMirror</a>
+      <span class="fmeta">No accounts. No servers. No tracking. Free, for anyone who wants to check their work.</span>
+    </div>
+  </footer>
+</div>
+
+<!-- ============================= ANALYZE ============================= -->
+<div class="view" id="view-analyze">
+  <div class="wrap analyze-wrap">
+    <div class="analyze-head">
+      <p class="eyebrow">Upload center</p>
+      <h2>Bring your product.</h2>
+      <p>Drop one or more files — an image, HTML/CSS/JS, or a ZIP export of a frontend project. Nothing leaves this tab unless you explicitly enable AI critique below.</p>
+    </div>
+
+    <div class="dropzone" id="dropzone">
+      <h3>Drop files here, or click to browse</h3>
+      <p>PNG · JPG · WebP · SVG · GIF · HTML · CSS · SCSS · JS · TS · JSX · TSX · ZIP</p>
+      <input type="file" id="file-input" multiple hidden accept=".png,.jpg,.jpeg,.webp,.svg,.gif,.heic,.pdf,.html,.htm,.css,.scss,.less,.js,.jsx,.ts,.tsx,.zip">
+    </div>
+    <div class="file-list" id="file-list"></div>
+    <div style="margin-top:12px;"><button class="btn-secondary" id="clear-files">Clear files</button></div>
+
+    <div class="paste-area">
+      <h4>Or paste HTML source directly</h4>
+      <p class="muted small" style="margin:0 0 8px;">For a live URL: open the page, view-source (Ctrl/Cmd+U or right-click → View Page Source), copy, and paste below. Browsers won't let a page fetch another site's HTML directly, so this is the reliable no-backend way in.</p>
+      <textarea id="html-paste" placeholder="&lt;html&gt;...&lt;/html&gt;"></textarea>
+    </div>
+
+    <div class="analyze-actions">
+      <button class="btn-primary" id="run-analysis" disabled>Run analysis →</button>
+      <div class="progress" id="progress"><span class="dot"></span><span>Working…</span></div>
+    </div>
+
+    <div class="ai-box" id="ai-box-anchor">
+      <h4>Optional: AI-enhanced critique</h4>
+      <p>Paste your own Anthropic API key to layer a qualitative AI critique (visual taste, business/marketing read, priority recommendations) on top of the deterministic checks above. The key is saved only in this browser's local storage and sent only to <code>api.anthropic.com</code> — UXMirror's pages never see or transmit it elsewhere. Leave this blank to use deterministic analysis only.</p>
+      <div class="ai-key-row">
+        <input type="password" id="ai-key-input" placeholder="sk-ant-...">
+        <button class="btn-secondary" id="ai-key-save">Save key</button>
+        <button class="btn-secondary" id="ai-key-clear">Clear key</button>
+      </div>
+      <label class="ai-toggle"><input type="checkbox" id="ai-enable-checkbox"> Use AI-enhanced critique for the next analysis</label>
+      <div class="status-msg" id="ai-key-status"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================= REPORT ============================= -->
+<div class="view" id="view-report">
+  <div class="wrap report-wrap">
+    <div id="report-root"><p class="muted">Run an analysis to see your report here.</p></div>
+  </div>
+</div>
+
+<!-- ============================= HISTORY ============================= -->
+<div class="view" id="view-history">
+  <div class="wrap history-wrap">
+    <div class="history-head">
+      <div>
+        <p class="eyebrow">On this device only</p>
+        <h2>Analysis history</h2>
+        <p>Stored in this browser's local storage. Nothing here is synced or sent anywhere — clearing your browser data clears this too.</p>
+      </div>
+      <button class="btn-secondary" id="clear-history">Delete all history</button>
+    </div>
+    <div class="history-list" id="history-list"></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.9.1/axe.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="engine.js"></script>
+<script src="ai.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
